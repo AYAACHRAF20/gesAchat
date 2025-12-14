@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Panier d'achats</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        button {
+            margin-left: 4px;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Panier d'achats</h1>
+
+    <input type="text" id="productName" placeholder="Nom du produit">
+    <input type="number" id="productQty" min="1" placeholder="Quantite"><br>
+    <br>
+    <button id="addBtn">Ajouter au panier</button>
+
+    <p id="emptyMsg">Le panier est vide</p>
+
+    <ul id="productList"></ul>
+
+    <p>Total des articles : <span id="total">0</span></p>
+
+    <script src="gesAchat.js"></script>
+</body>
+</html>
